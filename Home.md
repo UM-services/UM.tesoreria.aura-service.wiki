@@ -1,4 +1,4 @@
-# 📋 Wiki del Proyecto UM.tesoreria.core-service
+# 📋 Wiki del Proyecto UM.tesoreria.aura-service
 
 Esta wiki sirve como un portal de acceso rápido a los recursos más importantes del proyecto.
 
